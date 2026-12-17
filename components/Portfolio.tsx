@@ -118,8 +118,13 @@ export default function Portfolio() {
             <a className="button button-primary" href="#work">
               Explore my work <span>↘</span>
             </a>
-            <a className="inline-link" href="mailto:thanhsontran127@gmail.com">
-              Get in touch ↗
+            <a
+              href="/CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-link"
+            >
+              View my CV <span>↗</span>
             </a>
           </div>
         </motion.div>

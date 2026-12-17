@@ -81,6 +81,22 @@ a {
   border-radius: 50%;
   background: var(--accent);
   box-shadow: 0 0 14px #c7ff5e88;
+  animation: pulse-dot 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 14px #c7ff5e88;
+  }
+
+  50% {
+    opacity: 0.4;
+    transform: scale(0.8);
+    box-shadow: 0 0 4px #c7ff5e44;
+  }
 }
 .hero {
   position: relative;
