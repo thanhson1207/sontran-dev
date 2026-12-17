@@ -12,7 +12,14 @@ const projects = [
       "A dropshipping solution connecting AliExpress suppliers and Shopify, with AI-assisted product workflows and real-time processing updates.",
     contribution:
       "Built and maintained Shopify embedded app UI with Polaris and App Bridge, implemented real-time updates with Pusher, developed AI-supported product flows, and integrated backend REST APIs.",
-    stack: ["React.js", "TypeScript", "Shopify Polaris", "App Bridge", "Pusher", "REST API"],
+    stack: [
+      "React.js",
+      "TypeScript",
+      "Shopify Polaris",
+      "App Bridge",
+      "Pusher",
+      "REST API",
+    ],
     href: "https://apps.shopify.com/fiidomds",
     linkLabel: "Shopify App Store",
   },
@@ -25,7 +32,14 @@ const projects = [
       "A digital-asset trading platform featuring real-time market data, trading tools, and portfolio management.",
     contribution:
       "Implemented interfaces from Figma, integrated REST APIs and WebSocket data, worked on authentication and user flows, integrated financial charts, and optimized frontend rendering.",
-    stack: ["Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "REST API", "WebSocket"],
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "Tailwind CSS",
+      "REST API",
+      "WebSocket",
+    ],
   },
   {
     number: "03",
@@ -41,8 +55,17 @@ const projects = [
 ];
 
 const skills = [
-  "React.js", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "HTML & CSS",
-  "Shopify Polaris", "Shopify App Bridge", "REST API", "WebSocket", "Pusher",
+  "Next.js",
+  "React.js",
+  "TypeScript",
+  "JavaScript",
+  "Tailwind CSS",
+  "HTML & CSS",
+  "Shopify Polaris",
+  "Shopify App Bridge",
+  "REST API",
+  "WebSocket",
+  "Pusher",
 ];
 
 export default function Portfolio() {
@@ -57,7 +80,9 @@ export default function Portfolio() {
   return (
     <main id="top" className="site-shell">
       <header className="topbar">
-        <a className="brand" href="#top" aria-label="Thanh Son Tran home">ST<span>.</span></a>
+        <a className="brand" href="#top" aria-label="Thanh Son Tran home">
+          ST<span>.</span>
+        </a>
         <nav aria-label="Main navigation">
           <a href="#work">Work</a>
           <a href="#about">About</a>
@@ -76,16 +101,26 @@ export default function Portfolio() {
           variants={reveal}
           transition={{ duration: reduceMotion ? 0 : 0.8, ease }}
         >
-          <p className="eyebrow"><span /> FRONTEND DEVELOPER · HO CHI MINH CITY</p>
-          <h1>I build thoughtful<br />digital <em>experiences.</em></h1>
+          <p className="eyebrow">
+            <span /> FRONTEND DEVELOPER · HO CHI MINH CITY
+          </p>
+          <h1>
+            I build thoughtful
+            <br />
+            digital <em>experiences.</em>
+          </h1>
           <p className="hero-description">
             I&apos;m Thanh Son Tran, a Frontend Developer who enjoys building
             responsive interfaces, integrating APIs, and turning product ideas
             into practical web experiences.
           </p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#work">Explore my work <span>↘</span></a>
-            <a className="inline-link" href="mailto:thanhsontran127@gmail.com">Get in touch ↗</a>
+            <a className="button button-primary" href="#work">
+              Explore my work <span>↘</span>
+            </a>
+            <a className="inline-link" href="mailto:thanhsontran127@gmail.com">
+              Get in touch ↗
+            </a>
           </div>
         </motion.div>
 
@@ -100,14 +135,22 @@ export default function Portfolio() {
           <div className="art-ring ring-b" />
           <div className="art-ring ring-c" />
           <div className="art-glow" />
-          <div className="art-letter">S<span>.</span></div>
+          <div className="art-letter">
+            S<span>.</span>
+          </div>
           <span className="art-label label-a">BUILD WITH PURPOSE</span>
           <span className="art-label label-b">REACT / NEXT.JS / TS</span>
           <span className="art-plus plus-a">+</span>
           <span className="art-plus plus-b">+</span>
         </motion.div>
 
-        <div className="hero-bottom"><span>SCROLL TO EXPLORE</span><span className="scroll-track"><i /></span><span>01 — 04</span></div>
+        <div className="hero-bottom">
+          <span>SCROLL TO EXPLORE</span>
+          <span className="scroll-track">
+            <i />
+          </span>
+          <span>01 — 04</span>
+        </div>
       </section>
 
       <section id="work" className="work-section page-width section">
@@ -119,8 +162,16 @@ export default function Portfolio() {
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.65, ease }}
         >
-          <div><p className="eyebrow">SELECTED EXPERIENCE</p><h2>Work that <em>matters.</em></h2></div>
-          <p className="section-intro">Products and interfaces I&apos;ve helped build across e-commerce and digital assets.</p>
+          <div>
+            <p className="eyebrow">SELECTED EXPERIENCE</p>
+            <h2>
+              Work that <em>matters.</em>
+            </h2>
+          </div>
+          <p className="section-intro">
+            Products and interfaces I&apos;ve helped build across e-commerce and
+            digital assets.
+          </p>
         </motion.div>
 
         <div className="project-list">
@@ -139,12 +190,27 @@ export default function Portfolio() {
                 <p className="project-category">{project.category}</p>
                 <h3>{project.name}</h3>
                 <p className="project-summary">{project.summary}</p>
-                <div className="contribution"><span>MY CONTRIBUTION</span><p>{project.contribution}</p></div>
-                <div className="tags">{project.stack.map((item) => <span key={item}>{item}</span>)}</div>
+                <div className="contribution">
+                  <span>MY CONTRIBUTION</span>
+                  <p>{project.contribution}</p>
+                </div>
+                <div className="tags">
+                  {project.stack.map((item) => (
+                    <span key={item}>{item}</span>
+                  ))}
+                </div>
               </div>
               <div className="project-detail">
                 <span>{project.period}</span>
-                {project.href ? <a href={project.href} target="_blank" rel="noreferrer">{project.linkLabel} ↗</a> : <span className="muted-detail">Details available on request</span>}
+                {project.href ? (
+                  <a href={project.href} target="_blank" rel="noreferrer">
+                    {project.linkLabel} ↗
+                  </a>
+                ) : (
+                  <span className="muted-detail">
+                    Details available on request
+                  </span>
+                )}
               </div>
             </motion.article>
           ))}
@@ -160,7 +226,11 @@ export default function Portfolio() {
           transition={{ duration: 0.65, ease }}
         >
           <p className="eyebrow">A LITTLE ABOUT ME</p>
-          <h2>Curious by nature.<br /><em>Frontend by craft.</em></h2>
+          <h2>
+            Curious by nature.
+            <br />
+            <em>Frontend by craft.</em>
+          </h2>
         </motion.div>
         <motion.div
           className="about-details"
@@ -177,13 +247,22 @@ export default function Portfolio() {
           </p>
           <div className="education-row">
             <span className="small-label">EDUCATION</span>
-            <div><strong>International University</strong><span>Bachelor of Computer Science</span><span>Sep 2019 — Sep 2025</span></div>
+            <div>
+              <strong>International University</strong>
+              <span>Bachelor of Computer Science</span>
+              <span>Sep 2019 — Sep 2025</span>
+            </div>
           </div>
         </motion.div>
       </section>
 
       <section className="skills-section page-width section">
-        <div className="skills-heading"><p className="eyebrow">TOOLS OF THE TRADE</p><h2>My toolkit<em>.</em></h2></div>
+        <div className="skills-heading">
+          <p className="eyebrow">TOOLS OF THE TRADE</p>
+          <h2>
+            My toolkit<em>.</em>
+          </h2>
+        </div>
         <div className="skills-grid">
           {skills.map((skill, index) => (
             <motion.div
@@ -194,7 +273,9 @@ export default function Portfolio() {
               viewport={{ once: true, amount: 0.25 }}
               transition={{ duration: 0.35, delay: index * 0.035 }}
             >
-              <span>{String(index + 1).padStart(2, "0")}</span><strong>{skill}</strong><span className="skill-arrow">↗</span>
+              <span>{String(index + 1).padStart(2, "0")}</span>
+              <strong>{skill}</strong>
+              <span className="skill-arrow">↗</span>
             </motion.div>
           ))}
         </div>
@@ -209,15 +290,27 @@ export default function Portfolio() {
           transition={{ duration: 0.7, ease }}
         >
           <p className="eyebrow">HAVE A PROJECT IN MIND?</p>
-          <h2>Let&apos;s make<br /><em>something useful.</em></h2>
-          <a className="button button-primary" href="mailto:thanhsontran127@gmail.com">Email me <span>↗</span></a>
-          <p className="contact-email">thanhsontran127@gmail.com</p>
+          <h2>
+            Let&apos;s make
+            <br />
+            <em>something useful.</em>
+          </h2>
+          <a
+            className="button button-primary"
+            href="mailto:thanhsontran127@gmail.com"
+          >
+            Email me
+          </a>
+          <p className="contact-email">Mail: thanhsontran127@gmail.com</p>
+          <p className="contact-email">Phone: +84 916 407 532</p>
           <div className="contact-orbit" aria-hidden="true" />
         </motion.div>
       </section>
 
       <footer className="footer page-width">
-        <a className="brand" href="#top">ST<span>.</span></a>
+        <a className="brand" href="#top">
+          ST<span>.</span>
+        </a>
         <span>Designed &amp; built by Thanh Son Tran</span>
         <a href="#top">Back to top ↑</a>
       </footer>
